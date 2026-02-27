@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tutorial Hub - Master Your Skills</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<!-- Navigation Bar -->
+<nav class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10" id="navbar">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-10">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl font-bold">school</span>
+<span class="text-xl font-black tracking-tight text-slate-900 dark:text-slate-100 uppercase">Tutorial Hub</span>
+</div>
+<div class="hidden md:flex items-center gap-8 text-sm font-semibold">
+<a class="hover:text-primary transition-colors" href="#home">Home</a>
+<a class="hover:text-primary transition-colors" href="#Introduction">Intro</a>
+<a class="hover:text-primary transition-colors" href="#featured">Featured</a>
+<a class="hover:text-primary transition-colors" href="#categories-section">Categories</a>
+<a class="hover:text-primary transition-colors" href="#resources">Resources</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-primary/5 dark:bg-primary/10 rounded-full px-4 py-2 border border-primary/10">
+<span class="material-symbols-outlined text-primary text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-48 placeholder:text-slate-400" placeholder="Search tutorials..." type="text"/>
+</div>
+<button class="flex items-center justify-center p-2 rounded-full bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative overflow-hidden pt-20 pb-32" id="home">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(17,82,212,0.1),transparent)] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm">auto_awesome</span>
+                    Future of Learning
+                </div>
+<h1 class="text-6xl lg:text-7xl font-black leading-[1.1] tracking-tight text-slate-900 dark:text-slate-100">
+                    Master Your <br/><span class="text-primary">Skills</span>
+</h1>
+<p class="text-xl text-slate-600 dark:text-slate-400 max-w-lg leading-relaxed">
+                    Unlock your potential with our comprehensive learning platform designed for modern professionals. Stay ahead with curated industry-standard tutorials.
+                </p>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-primary/20 transition-all flex items-center gap-2">
+                        Get Started <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">
+                        View Demo
+                    </button>
+</div>
+</div>
+<div class="relative">
+<div class="w-full aspect-square rounded-3xl bg-gradient-to-br from-primary/20 to-primary/5 border border-primary/10 flex items-center justify-center overflow-hidden shadow-2xl" data-alt="Abstract 3D shapes representing modern education technology">
+<span class="material-symbols-outlined text-[12rem] text-primary/40">rocket_launch</span>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 flex items-center gap-4">
+<div class="size-12 rounded-full bg-green-100 text-green-600 flex items-center justify-center">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<div class="text-sm font-bold">12k+ Active Students</div>
+<div class="text-xs text-slate-500">Joining us daily</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- Introduction Section -->
+<section class="py-24 bg-white dark:bg-slate-900/50" id="Introduction">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h2 class="text-4xl font-black text-slate-900 dark:text-slate-100 mb-6">Learn at Your Own Pace</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 max-w-3xl mx-auto leading-relaxed">
+                Our platform's mission is to provide accessible, high-quality education to everyone, everywhere. Study whenever you want and build your career with professional tools and dedicated support.
+            </p>
+<div class="grid md:grid-cols-3 gap-8 mt-16">
+<div class="p-8 rounded-2xl bg-background-light dark:bg-background-dark border border-primary/5 hover:border-primary/20 transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block group-hover:scale-110 transition-transform">schedule</span>
+<h3 class="text-xl font-bold mb-2">Flexible Schedule</h3>
+<p class="text-slate-500 text-sm">Access content 24/7 from any device across the globe.</p>
+</div>
+<div class="p-8 rounded-2xl bg-background-light dark:bg-background-dark border border-primary/5 hover:border-primary/20 transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block group-hover:scale-110 transition-transform">workspace_premium</span>
+<h3 class="text-xl font-bold mb-2">Expert-led</h3>
+<p class="text-slate-500 text-sm">Learn from industry veterans with years of practical experience.</p>
+</div>
+<div class="p-8 rounded-2xl bg-background-light dark:bg-background-dark border border-primary/5 hover:border-primary/20 transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 block group-hover:scale-110 transition-transform">verified</span>
+<h3 class="text-xl font-bold mb-2">Industry Certified</h3>
+<p class="text-slate-500 text-sm">Earn recognized certificates to boost your professional portfolio.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Section (Browse by Category) -->
+<section class="py-24 overflow-hidden" id="featured">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex items-end justify-between mb-12">
+<div>
+<h2 class="text-3xl font-black">Browse by Category</h2>
+<p class="text-slate-500 mt-2">Explore our most popular learning domains</p>
+</div>
+</div>
+<div class="flex gap-6 overflow-x-auto pb-8 snap-x no-scrollbar">
+<!-- Tech -->
+<div class="min-w-[300px] snap-start bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl transition-all">
+<div class="w-full aspect-video bg-primary/10 rounded-xl mb-6 flex items-center justify-center" data-alt="Icon representation for Technology and Coding">
+<span class="material-symbols-outlined text-5xl text-primary">terminal</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Tech &amp; Coding</h3>
+<p class="text-slate-500 text-sm mb-6">Full-stack development, Python, and data engineering pathways.</p>
+<button class="w-full py-3 rounded-lg bg-primary/5 text-primary font-bold hover:bg-primary hover:text-white transition-all">Read More</button>
+</div>
+<!-- Design -->
+<div class="min-w-[300px] snap-start bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl transition-all">
+<div class="w-full aspect-video bg-primary/10 rounded-xl mb-6 flex items-center justify-center" data-alt="Icon representation for UI UX Design">
+<span class="material-symbols-outlined text-5xl text-primary">palette</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Design UI/UX</h3>
+<p class="text-slate-500 text-sm mb-6">Visual communication, user research, and interactive prototypes.</p>
+<button class="w-full py-3 rounded-lg bg-primary/5 text-primary font-bold hover:bg-primary hover:text-white transition-all">Read More</button>
+</div>
+<!-- Business -->
+<div class="min-w-[300px] snap-start bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl transition-all">
+<div class="w-full aspect-video bg-primary/10 rounded-xl mb-6 flex items-center justify-center" data-alt="Icon representation for Business Strategy">
+<span class="material-symbols-outlined text-5xl text-primary">insights</span>
+</div>
+<h3 class="text-xl font-bold mb-2">Business Strategy</h3>
+<p class="text-slate-500 text-sm mb-6">Project management, entrepreneurship, and financial analysis.</p>
+<button class="w-full py-3 rounded-lg bg-primary/5 text-primary font-bold hover:bg-primary hover:text-white transition-all">Read More</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Categories Section -->
+<section class="py-24 bg-primary/5" id="categories-section">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="text-3xl font-black">Learning Paths</h2>
+<p class="text-slate-500 mt-2">Structured curriculum for career excellence</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Path 1 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 shadow-sm group">
+<div class="w-full aspect-[4/3] bg-slate-200 dark:bg-slate-700 relative overflow-hidden" data-alt="Learning path preview image for Web Development">
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-4">
+<span class="text-white text-xs font-bold bg-primary px-2 py-1 rounded">Beginner</span>
+</div>
+</div>
+<div class="p-6">
+<h4 class="font-bold text-lg mb-4">Web Architecture</h4>
+<button class="flex items-center gap-2 text-primary font-bold text-sm hover:gap-3 transition-all">
+                            View Resource <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Path 2 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 shadow-sm group">
+<div class="w-full aspect-[4/3] bg-slate-200 dark:bg-slate-700 relative overflow-hidden" data-alt="Learning path preview image for Data Science">
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-4">
+<span class="text-white text-xs font-bold bg-primary px-2 py-1 rounded">Advanced</span>
+</div>
+</div>
+<div class="p-6">
+<h4 class="font-bold text-lg mb-4">AI Foundations</h4>
+<button class="flex items-center gap-2 text-primary font-bold text-sm hover:gap-3 transition-all">
+                            View Resource <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Path 3 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 shadow-sm group">
+<div class="w-full aspect-[4/3] bg-slate-200 dark:bg-slate-700 relative overflow-hidden" data-alt="Learning path preview image for Graphic Design">
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-4">
+<span class="text-white text-xs font-bold bg-primary px-2 py-1 rounded">Intermediate</span>
+</div>
+</div>
+<div class="p-6">
+<h4 class="font-bold text-lg mb-4">Visual Branding</h4>
+<button class="flex items-center gap-2 text-primary font-bold text-sm hover:gap-3 transition-all">
+                            View Resource <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Path 4 -->
+<div class="bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-100 dark:border-slate-700 shadow-sm group">
+<div class="w-full aspect-[4/3] bg-slate-200 dark:bg-slate-700 relative overflow-hidden" data-alt="Learning path preview image for Project Management">
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end p-4">
+<span class="text-white text-xs font-bold bg-primary px-2 py-1 rounded">Professional</span>
+</div>
+</div>
+<div class="p-6">
+<h4 class="font-bold text-lg mb-4">Agile Mastery</h4>
+<button class="flex items-center gap-2 text-primary font-bold text-sm hover:gap-3 transition-all">
+                            View Resource <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sample Resources Section -->
+<section class="py-24" id="resources">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-6">
+<h2 class="text-3xl font-black">Find a Learning Center</h2>
+<p class="text-slate-500">Locate our physical hubs for in-person workshops and networking events.</p>
+<div class="w-full aspect-video rounded-3xl bg-slate-200 overflow-hidden relative" data-location="San Francisco, California" style="">
+<!-- Placeholder for interactive map -->
+<div class="absolute inset-0 flex items-center justify-center bg-slate-100 dark:bg-slate-800">
+<span class="material-symbols-outlined text-6xl text-slate-300">map</span>
+</div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<span class="material-symbols-outlined text-primary text-5xl">location_on</span>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h2 class="text-3xl font-black">Featured Resource</h2>
+<div class="p-8 rounded-3xl bg-slate-900 text-white relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[8rem]">menu_book</span>
+</div>
+<div class="relative z-10">
+<span class="inline-block bg-primary/30 text-primary px-3 py-1 rounded-full text-xs font-bold mb-4 uppercase">Free E-Book</span>
+<h3 class="text-2xl font-bold mb-4">The 2026 Developer Handbook</h3>
+<p class="text-slate-400 mb-8 leading-relaxed">
+                                A comprehensive guide to the latest trends in software development, including AI integration, cloud-native architectures, and ethical coding practices.
+                            </p>
+<div class="flex items-center gap-6">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-xl font-bold transition-all">Download Now</button>
+<span class="text-sm text-slate-500">4.8k Downloads</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-24 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800" id="about">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid lg:grid-cols-2 gap-20">
+<div>
+<h2 class="text-3xl font-black mb-6">Mission Statement</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed italic border-l-4 border-primary pl-6">
+                        "To democratize professional education by building a global ecosystem where skills are accessible to every motivated learner, regardless of their background or geography. We believe in the power of continuous learning to transform lives."
+                    </p>
+<div class="mt-10 flex items-center gap-4">
+<div class="size-12 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<div>
+<div class="font-bold">Innovation Focused</div>
+<div class="text-sm text-slate-500">Always updating content for the future.</div>
+</div>
+</div>
+</div>
+<div>
+<h2 class="text-3xl font-black mb-6">Contact Us</h2>
+<div class="space-y-6">
+<a class="flex items-center gap-4 p-4 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-all border border-transparent hover:border-slate-200" href="mailto:hello@tutorialhub.com">
+<div class="size-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<div class="text-xs font-bold text-slate-400 uppercase">Email Us</div>
+<div class="text-lg font-bold">hello@tutorialhub.com</div>
+</div>
+</a>
+<div class="flex items-center gap-4 p-4 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-all border border-transparent hover:border-slate-200">
+<div class="size-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<div class="text-xs font-bold text-slate-400 uppercase">Call Support</div>
+<div class="text-lg font-bold">+1 (555) 123-4567</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="py-12 bg-background-light dark:bg-background-dark border-t border-slate-100 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2 text-slate-500">
+<span class="material-symbols-outlined">school</span>
+<span class="font-bold">Tutorial Hub</span>
+</div>
+<p class="text-slate-400 text-sm">© 2026 Tutorial Hub. All rights reserved.</p>
+<div class="flex items-center gap-6">
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">brand_family</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-slate-400 hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">hub</span></a>
+</div>
+</div>
+</footer>
+</body></html>
